@@ -1,0 +1,47 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Prata&display=swap");
+
+@import "tailwindcss";
+
+  @tailwind utilities;
+
+
+/* Example customizing theme directly */
+@theme {
+  --color-primary: #1DA1F2;
+}
+
+
+/* Example: customizing theme directly in CSS */
+@theme {
+  --color-primary: #1DA1F2;
+}
+
+* {
+  font-family: Outfit;
+}
+.prata-regular {
+  font-family: "Prata", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+::-webkit-scrollbar{
+  @apply hidden
+}
+@media (max-width:640px) {
+  a.active{
+    background-color: black;
+    color:white ;
+  }
+}
+.verify {
+  animation: rotate 1s infinite;
+}
+
+@keyframes rotate {
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+
